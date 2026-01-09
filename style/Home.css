@@ -237,63 +237,22 @@ body {
     padding-top: 20px;
 }
 
-.icon-item-more {
+.template-item-more {
     display: flex;
     align-items: center;
-    margin-left: 2rem;
+    margin-left: 5rem;
+    text-align: center;
 }
 
-.text-item-more {
-    display: flex;
-    align-items: center;
-    margin-left: 5.3rem;
-    margin-top: 10px;
+.box-item-more {
+    margin-right: 60px;
 }
 
-/* --- more-text --- */
-
-#text-more-1 {
+#text-more {
     font-family: "Unbounded", sans-serif;
     font-optical-sizing: auto;
     font-weight: 600;
     font-style: normal;
-    font-size: 15px;
-    margin-right: 2.7rem;
-}
-
-#text-more-2 {
-    font-family: "Unbounded", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 600;
-    font-style: normal;
-    font-size: 15px;
-    margin-right: 2.5rem;
-}
-
-#text-more-3 {
-    font-family: "Unbounded", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 600;
-    font-style: normal;
-    font-size: 15px;
-    margin-right: 3.1rem;
-}
-
-#text-more-4 {
-    font-family: "Unbounded", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 600;
-    font-style: normal;
-    font-size: 15px;
-    margin-right: 5.1rem;
-}
-
-#text-more-5 {
-    font-family: "Unbounded", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 600;
-    font-style: normal;
-    font-size: 15px;
 }
 
 h1 {
@@ -354,67 +313,7 @@ input::placeholder {
 
 /* --- Item box --- */
 
-.box1 {
-    background: #B140A9;
-    background: linear-gradient(180deg,
-            rgba(177, 64, 169, 1) 8%,
-            rgba(192, 66, 68, 1) 36%,
-            rgba(54, 100, 116, 1) 60%,
-            rgba(40, 41, 126, 1) 92%);
-    width: 10.7rem;
-    height: 16rem;
-    padding: 10px;
-    border-radius: 10px;
-    margin-bottom: 2px;
-    font-size: 10px;
-}
-
-.box2 {
-    background: #B140A9;
-    background: linear-gradient(180deg,
-            rgba(177, 64, 169, 1) 8%,
-            rgba(192, 66, 68, 1) 36%,
-            rgba(54, 100, 116, 1) 60%,
-            rgba(40, 41, 126, 1) 92%);
-    width: 10.7rem;
-    height: 16rem;
-    padding: 10px;
-    border-radius: 10px;
-    margin-bottom: 2px;
-    font-size: 10px;
-}
-
-.box3 {
-    background: #B140A9;
-    background: linear-gradient(180deg,
-            rgba(177, 64, 169, 1) 8%,
-            rgba(192, 66, 68, 1) 36%,
-            rgba(54, 100, 116, 1) 60%,
-            rgba(40, 41, 126, 1) 92%);
-    width: 10.7rem;
-    height: 16rem;
-    padding: 10px;
-    border-radius: 10px;
-    margin-bottom: 2px;
-    font-size: 10px;
-}
-
-.box4 {
-    background: #B140A9;
-    background: linear-gradient(180deg,
-            rgba(177, 64, 169, 1) 8%,
-            rgba(192, 66, 68, 1) 36%,
-            rgba(54, 100, 116, 1) 60%,
-            rgba(40, 41, 126, 1) 92%);
-    width: 10.7rem;
-    height: 16rem;
-    padding: 10px;
-    border-radius: 10px;
-    margin-bottom: 2px;
-    font-size: 10px;
-}
-
-.box5 {
+.box {
     background: #B140A9;
     background: linear-gradient(180deg,
             rgba(177, 64, 169, 1) 8%,
@@ -431,31 +330,7 @@ input::placeholder {
 
 /* --- hover-box --- */
 
-.box1:hover {
-    animation: hover-box 2s forwards linear;
-    transform: scale(1.1);
-    transition: 3s;
-}
-
-.box2:hover {
-    animation: hover-box 2s forwards linear;
-    transform: scale(1.1);
-    transition: 3s;
-}
-
-.box3:hover {
-    animation: hover-box 2s forwards linear;
-    transform: scale(1.1);
-    transition: 3s;
-}
-
-.box4:hover {
-    animation: hover-box 2s forwards linear;
-    transform: scale(1.1);
-    transition: 3s;
-}
-
-.box5:hover {
+.box:hover {
     animation: hover-box 2s forwards linear;
     transform: scale(1.1);
     transition: 3s;
@@ -491,7 +366,6 @@ button:active {
     width: 65px;
     height: 65px;
     border-radius: 8px;
-    margin-left: 90px;
 }
 
 #img {
